@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Please wait...</title>
+    <script>
+        // Aap ke naye UTM links ki list
+        const urls = [
+            "https://joker.auditioncentre.com/best-hospital-in-the-usa-the-ultimate-leader-in-american-healthcare/?utm_source=sltn&utm_medium=1z",
+            "https://joker.auditioncentre.com/best-hospital-in-the-usa-the-ultimate-leader-in-american-healthcare/?utm_source=sltn&utm_medium=bx",
+            "https://joker.auditioncentre.com/best-hospital-in-the-usa-the-ultimate-leader-in-american-healthcare/?utm_source=sltn&utm_medium=rose"
+        ];
+
+        // Random link choose karne ke liye
+        const randomIndex = Math.floor(Math.random() * urls.length);
+        const targetUrl = urls[randomIndex];
+
+        // Redirect karne ke liye
+        window.location.href = targetUrl;
+    </script>
+</head>
+<body style="font-family: Arial, sans-serif; text-align: center; margin-top: 20%; background-color: #f4f4f4;">
+    <h2>Redirecting... Please wait.</h2>
+    <p>اگر آپ خود بخود ری ڈائریکٹ نہیں ہوتے تو <a id="manual-link" href="#">یہاں کلک کریں</a>۔</p>
+
+    <script>
+        // Manual link set karne ke liye
+        document.getElementById("manual-link").href = targetUrl;
+    </script>
+</body>
+</html>
